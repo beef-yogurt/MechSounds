@@ -32,7 +32,7 @@ application, or game you are in. The setting is remembered.
 
 ## Get it
 
-[Download MechSounds v21](https://muse.ai/files/1323371437529100/1571266801492257/zh5093x4o9x1t4sleqswsufg/MechSounds-v21.zip) — ready-to-run zip (exe + sounds).
+[Download MechSounds v21](https://muse.ai/files/1323371437529100/1503510497985891/vi9kk2i8jk30qnmelts5fi9i/MechSounds-v21.zip) — ready-to-run zip (exe + sounds).
 Unzip it anywhere and double-click `MechSounds.exe` — the `sounds/`
 folder must stay next to the exe.
 
